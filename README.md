@@ -1,13 +1,13 @@
-# AI Chatbot — Gemini-Powered
+# AI Chatbot - Gemini-Powered
 
-A multi-turn AI chatbot built with Python and Streamlit.
+A multi turn AI chatbot built with Python and Streamlit.
 
 ## Badges
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue.svg)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-orange.svg)](https://streamlit.io)
 [![Gemini](https://img.shields.io/badge/Gemini-Flash--Lite-green.svg)](https://ai.google.dev)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)]
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://MIT.in)
 
 ## Tech Stack
 
